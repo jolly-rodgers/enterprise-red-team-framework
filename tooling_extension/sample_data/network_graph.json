@@ -1,0 +1,15 @@
+{
+  "nodes": {
+    "Workstation": {"type": "host"},
+    "JumpBox": {"type": "jump"},
+    "AppServer01": {"type": "server"},
+    "FileServer01": {"type": "fileserver"},
+    "DomainController01": {"type": "dc"}
+  },
+  "edges": {
+    "Workstation": ["JumpBox", "FileServer01"],
+    "JumpBox": ["AppServer01", "DomainController01"],
+    "FileServer01": ["AppServer01"],
+    "AppServer01": ["DomainController01"]
+  }
+}

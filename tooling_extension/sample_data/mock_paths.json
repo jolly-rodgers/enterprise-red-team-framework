@@ -1,0 +1,17 @@
+[
+  {
+    "nodes": [
+      {"name": "jordan.user"},
+      {"name": "Helpdesk"},
+      {"name": "svc_backup"},
+      {"name": "Domain Admins"}
+    ]
+  },
+  {
+    "nodes": [
+      {"name": "jordan.user"},
+      {"name": "FileServer01"},
+      {"name": "IT Support"}
+    ]
+  }
+]
